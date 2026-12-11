@@ -1,3 +1,53 @@
+@font-face {
+    font-family: 'EB Garamond';
+    src: url('../fonts/eb-garamond-latin.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 400 800;
+    font-display: swap;
+}
+
+/* The six icons used on the site come from Font Awesome Free 6.6.0. */
+@font-face {
+    font-family: 'Site Solid Icons';
+    src: url('../fonts/site-solid.woff') format('woff');
+    font-weight: 900;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Site Brand Icons';
+    src: url('../fonts/site-brands.woff') format('woff');
+    font-weight: 400;
+    font-display: block;
+}
+
+.fa, .fas, .fa-solid, .fab, .fa-brands {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    display: inline-block;
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+}
+
+.fa, .fas, .fa-solid {
+    font-family: 'Site Solid Icons';
+    font-weight: 900;
+}
+
+.fab, .fa-brands {
+    font-family: 'Site Brand Icons';
+    font-weight: 400;
+}
+
+.fa-file-pdf::before { content: "\f1c1"; }
+.fa-envelope::before { content: "\f0e0"; }
+.fa-map-marker-alt::before { content: "\f3c5"; }
+.fa-external-link-alt::before { content: "\f35d"; }
+.fa-signal-messenger::before { content: "\e663"; }
+.fa-youtube::before { content: "\f167"; }
+
 :root {
     /* Color Variables */
     --primary-color: #007bff;
@@ -49,13 +99,27 @@ body {
 /* Background Layer */
 .bg {
     background: url('../img/background.png') no-repeat center center;
-    background-size: cover; /* Ensure the background image covers the entire area */
+    background-image: image-set(
+        url('../img/background.webp') type('image/webp'),
+        url('../img/background.png') type('image/png')
+    );
+    background-size: cover;
     position: fixed; /* Fixes the background in place */
     top: 0;
     left: 0;
     width: 100vw; /* Full viewport width */
     height: 100vh; /* Full viewport height */
     z-index: -1; /* Pushes the background behind everything else */
+}
+
+/* The portrait asset keeps the original canvas so its visible pixels align at every scale. */
+@media (max-aspect-ratio: 4/5) {
+    .bg {
+        background-image: image-set(
+            url('../img/background-portrait.webp') type('image/webp'),
+            url('../img/background.png') type('image/png')
+        );
+    }
 }
 
 /* Content Layer */
@@ -251,7 +315,7 @@ section {
     z-index: 50; /* Ensure it's above the rest of the content */
 }
 
-.sticky-title h1 {
+.sticky-title h2 {
     font-size: 2.8rem; /* Make the title bigger */
 }
 
@@ -259,7 +323,7 @@ section {
 
 /* Adjustments for larger screens */
 @media (min-width: 1200px) {
-    .sticky-title h1 {
+    .sticky-title h2 {
         font-size: 3.2rem; /* Make the title bigger */
     }
 }
@@ -375,6 +439,8 @@ section {
 
 @media (max-width: 991px) {
     .navbar-collapse {
+        max-height: calc(100vh - 73px);
+        max-height: calc(100dvh - 73px);
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Slight shadow to the bottom */
     }
 }
@@ -499,6 +565,11 @@ footer {
 
 .network-icons li {
     display: inline-block;
+}
+
+.network-icons img {
+    width: auto;
+    height: 34px;
 }
 
 .network-icons a {

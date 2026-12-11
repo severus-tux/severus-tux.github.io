@@ -166,28 +166,20 @@ function formatDateWithSuffix($date) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Vishwa Prakash HV</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap"> -->
-    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"> -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Tangerine&display=swap" rel="stylesheet">
+    <title>Talks and Conference Tracker | Vishwa Prakash HV</title>
+    <meta name="description" content="Slides and recordings from Vishwa Prakash HV's research talks, with conference deadlines and venues in theoretical computer science.">
+    <link rel="preload" as="image" type="image/webp" href="assets/img/background-portrait.webp" media="(max-aspect-ratio: 4/5)">
+    <link rel="preload" as="image" type="image/webp" href="assets/img/background.webp" media="not all and (max-aspect-ratio: 4/5)">
+    <link rel="preload" href="assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="assets/vendor/bootstrap-5.3.0-alpha1/bootstrap.min.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="assets/css/resource_styles.css" rel="stylesheet">
-    <link href="assets/css/timeline.css" rel="stylesheet">
+    <script defer src="assets/vendor/bootstrap-5.3.0-alpha1/bootstrap.bundle.min.js"></script>
+    <script defer src="assets/js/site.js"></script>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/favicon/android-chrome-192x192.png" sizes="192x192" />
-    <link rel="icon" type="image/png" href="assets/favicon/android-chrome-512x512.png" sizes="512x512" />
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" href="assets/favicon/favicon-16x16.png" sizes="16x16" />
-    <link rel="icon" type="image/png" href="assets/favicon/favicon-32x32.png" sizes="32x32" />
-    <link rel="shortcut icon" href="assets/favicon/favicon.ico" />
+    <link rel="icon" href="assets/favicon/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
     <link rel="manifest" href="assets/favicon/site.webmanifest" />
 
 
@@ -195,7 +187,7 @@ function formatDateWithSuffix($date) {
 <body>
 
     <!-- Background section -->
-    <div class="bg"></div>
+    <div class="bg" aria-hidden="true"></div>
 
     <!-- Main content section -->
     <div class="content">
@@ -214,9 +206,6 @@ function formatDateWithSuffix($date) {
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
                         <a class="nav-link" href="index.html#home" >Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about" >Timeline</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="index.html#research" >Research</a>
@@ -332,21 +321,6 @@ function formatDateWithSuffix($date) {
     </footer>
     
     
-
-    <!-- Include jQuery -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <!-- Include JavaScript file -->
-    <!-- <script src="assets/js/scroll.js"></script> -->
-    <!-- <script src="assets/js/readmore.js"></script> -->
-    <!-- Bootstrap 5 JS and Popper.js -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
-    <script>
-        $(".navbar-collapse a").click(function () {
-          $(".navbar-collapse").collapse("hide");
-        });
-    </script>
-
 
     </div> 
     <!-- div content -->

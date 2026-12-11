@@ -3,37 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Vishwa Prakash HV</title>
-    <meta name="description" content="Homepage of Vishwa Prakash HV, a PhD student in Computer Science at Chennai Mathematical Institute.  Research interests include Computational Social Choice, Algorithmic Game Theory, Graph theory, and Combinatorics.">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap"> -->
-    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"> -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <title>Vishwa Prakash HV | Fair Division and Computational Social Choice</title>
+    <meta name="description" content="Vishwa Prakash HV is a postdoctoral fellow at Keio University researching discrete fair division, computational social choice, and algorithmic game theory.">
+    <link rel="canonical" href="https://vishwaprakash.com/">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Vishwa Prakash HV">
+    <meta property="og:title" content="Vishwa Prakash HV | Fair Division and Computational Social Choice">
+    <meta property="og:description" content="Vishwa Prakash HV is a postdoctoral fellow at Keio University researching discrete fair division, computational social choice, and algorithmic game theory.">
+    <meta property="og:url" content="https://vishwaprakash.com/">
+    <meta property="og:image" content="https://vishwaprakash.com/assets/img/me-green-smaler.jpeg">
+    <meta property="og:image:width" content="320">
+    <meta property="og:image:height" content="320">
+    <meta property="og:image:alt" content="Vishwa Prakash HV">
+    <meta name="twitter:card" content="summary">
+    <link rel="preload" as="image" type="image/webp" href="assets/img/background-portrait.webp" media="(max-aspect-ratio: 4/5)">
+    <link rel="preload" as="image" type="image/webp" href="assets/img/background.webp" media="not all and (max-aspect-ratio: 4/5)">
+    <link rel="preload" href="assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="assets/vendor/bootstrap-5.3.0-alpha1/bootstrap.min.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/timeline.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    
+    <script defer src="assets/vendor/bootstrap-5.3.0-alpha1/bootstrap.bundle.min.js"></script>
+    <script defer src="assets/js/site.js"></script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://vishwaprakash.com/",
+        "mainEntity": {
+            "@type": "Person",
+            "@id": "https://vishwaprakash.com/#profile",
+            "name": "Vishwa Prakash HV",
+            "url": "https://vishwaprakash.com/",
+            "image": "https://vishwaprakash.com/assets/img/me-green-smaler.jpeg",
+            "jobTitle": "Postdoctoral Fellow",
+            "worksFor": { "@type": "Organization", "name": "Keio University" },
+            "affiliation": { "@type": "Organization", "name": "The University of Tokyo" },
+            "knowsAbout": ["Discrete fair division", "Computational social choice", "Algorithmic game theory"],
+            "sameAs": [
+                "https://scholar.google.com/citations?user=nIyU69UAAAAJ",
+                "https://dblp.org/pid/279/6491.html",
+                "https://www.linkedin.com/in/severustux/",
+                "https://arxiv.org/a/prakashhv_v_1.html"
+            ]
+        }
+    }
+    </script>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/favicon/android-chrome-192x192.png" sizes="192x192" />
-    <link rel="icon" type="image/png" href="assets/favicon/android-chrome-512x512.png" sizes="512x512" />
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" href="assets/favicon/favicon-16x16.png" sizes="16x16" />
-    <link rel="icon" type="image/png" href="assets/favicon/favicon-32x32.png" sizes="32x32" />
-    <link rel="shortcut icon" href="assets/favicon/favicon.ico" />
+    <link rel="icon" href="assets/favicon/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
     <link rel="manifest" href="assets/favicon/site.webmanifest" />
 </head>
 <body>
 
     <!-- Background section -->
-    <div class="bg"></div>
+    <div class="bg" aria-hidden="true"></div>
 
     <!-- Main content section -->
     <div class="content">
@@ -52,9 +76,6 @@
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
                         <a class="nav-link" href="#home" >Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about" >Timeline</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#research" >Research</a>
@@ -83,42 +104,46 @@
         </div>
     </nav>
 
+    <main>
     <!-- Home Section -->
     <section id="home">
+        <h1 class="visually-hidden">Vishwa Prakash HV</h1>
         <div class="container">
             <div class="modal-body row">
                 <div class="col-sm-12 col-md-12 col-lg-4 col-xl-4 col-xxl-4">
                     <div id="profile">
-                        <img class="profile-pic" src="assets/img/me-green-smaler.jpeg" alt="Vishwa Prakash HV">
-                        <ul class="network-icons" aria-hidden="true">
-                        
+                        <img class="profile-pic" src="assets/img/me-green-smaler.jpeg" alt="Vishwa Prakash HV" width="320" height="320" fetchpriority="high">
+                        <ul class="network-icons">
                             <li>
-                                <a href="https://scholar.google.com/citations?user=nIyU69UAAAAJ" target="_blank" rel="noopener" aria-label="google-scholar" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Google Scholar">
-                                    <img src="assets/img/Google_Scholar_logo_Small.png" alt="googleScholar" style="width: 34px; height: 34px;">
+                                <a href="https://scholar.google.com/citations?user=nIyU69UAAAAJ" target="_blank" rel="me noopener" aria-label="Google Scholar" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Google Scholar">
+                                    <picture>
+                                        <source type="image/webp" srcset="assets/img/Google_Scholar_logo_Small.webp">
+                                        <img src="assets/img/Google_Scholar_logo_Small.png" alt="" width="320" height="320">
+                                    </picture>
                                 </a>
                             </li>
-                            
                             <li>
-                                <a href="https://dblp.org/pid/279/6491.html" target="_blank" rel="noopener" aria-label="dblp" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="DBLP">
-                                    <img src="assets/img/dblp-logo_Small.png" alt="dblp" style="width: 34px; height: 34px;">
+                                <a href="https://dblp.org/pid/279/6491.html" target="_blank" rel="me noopener" aria-label="DBLP" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="DBLP">
+                                    <picture>
+                                        <source type="image/webp" srcset="assets/img/dblp-logo_Small.webp">
+                                        <img src="assets/img/dblp-logo_Small.png" alt="" width="256" height="256">
+                                    </picture>
                                 </a>
                             </li>
-                            
                             <li>
-                                <a href="https://www.researchgate.net/profile/Vishwa-Prakash-Hv" target="_blank" rel="noopener" aria-label="researchgate" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="ResearchGate">
-                                    <img src="assets/img/ResearchGate-logo_Small.png" alt="ResearchGate" style="width: 34px; height: 34px;">
+                                <a href="https://www.linkedin.com/in/severustux/" target="_blank" rel="me noopener" aria-label="LinkedIn" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="LinkedIn">
+                                    <picture>
+                                        <source type="image/webp" srcset="assets/img/linkedin.webp">
+                                        <img src="assets/img/linkedin.png" alt="" width="102" height="102">
+                                    </picture>
                                 </a>
                             </li>
-                            
                             <li>
-                                <a href="https://bsky.app/profile/vishwaprakash.com" target="_blank" rel="noopener" aria-label="bluesky" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Bluesky">
-                                    <img src="assets/img/Bluesky_Logo_Small.png" alt="Bluesky" style="height: 34px;width: auto;">
-                                </a>
-                            </li>
-                            
-                            <li>
-                                <a href="https://arxiv.org/a/prakashhv_v_1.html" target="_blank" rel="noopener" aria-label="arxiv" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Arxiv">
-                                    <img src="assets/img/ArXiv_logo2_Small.png" alt="Arxiv" style=" height: 34px;">
+                                <a href="https://arxiv.org/a/prakashhv_v_1.html" target="_blank" rel="me noopener" aria-label="arXiv" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="arXiv">
+                                    <picture>
+                                        <source type="image/webp" srcset="assets/img/ArXiv_logo2_Small.webp">
+                                        <img src="assets/img/ArXiv_logo2_Small.png" alt="" width="260" height="320">
+                                    </picture>
                                 </a>
                             </li>
                         </ul>
@@ -150,104 +175,12 @@
     Before joining Keio, I was a research associate at TIFR, where I worked with
     <a href="https://www.tcs.tifr.res.in/~umang/">Prof. Umang Bhaskar</a>.
 </p>
-                            
-                     
-
-
-                    
-                            <a class="btn btn-outline-primary btn-page-header mt-4 mb-4 btn-lg" href="./assets/files/vishwa_cv.pdf" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> Download CV
-                            </a>
                         </div>
                     </div>
                 </div> 
             </div>         
         </div>
     </section>
-    
-    <!-- Timeline Section -->
-    <section id="about">
-        <div class="container">
-            <div class="modal-body row">
-                <div class="col-sm-12 col-md-12 col-lg-5 col-xl-6 col-xxl-6">
-                    <div class="events">
-                        <h2>Upcoming</h2>
-                        
-                        <div class="event-list">
-                            <ul class="timeline">
-
-                                <li class="event" data-date="Aug 2025">
-                                    <h4> I will be attending the <a href="https://2026.ijcai.org" target="_blank" rel="noopener"> IJCAI 2026</a></h4>
-                                    <p> Bremen, Germany</p>
-                                </li>
-                                <li class="event" data-date="Aug 2026">
-                                    <h4> I will be presenting our recent result on EQ1 allocaitons at the <a href="https://sites.google.com/view/fairdivisionworkshop2026/" target="_blank" rel="noopener"> CFD workshop</a> at IJCAI</h4>
-                                    <p> Bremen, Germany</p>
-                                </li>                              
-                            </ul>
-                        </div>
-                       
-                        <h2>Recent Highlights</h2>
-
-                        <div class="event-list">
-                            <ul class="timeline">
-                                <li class="event" data-date="June 2026">
-                                    <h4>Defended my PhD thesis.</h4>
-                                    <p>Chennai, India</p>
-                                </li>
-                                <li class="event" data-date="Feb 2026">
-                                    <h4>I will be working as a research associate at TIFR.</h4>
-                                    <p>Mumbai, India</p>
-                                </li>
-                                
-                                
-                                
-                            </ul>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="col-sm-12 col-md-12 col-lg-7 col-xl-6 col-xxl-6">
-                    <div class="container">
-                        <h2>Education</h2>
-                        <div class="row">
-                            <div class="col-md-12">
-                                <div class="card">
-                                    <div class="card-body">
-                                        <!-- <h6 class="card-title">Education</h6> -->
-                                        <div id="content">
-                                            <ul class="timeline">
-                                                <li class="event" data-date="2020 - Present">
-                                                    <h4>PhD in Computer Science</h4>
-                                                    <p>Chennai Mathematical Institute</p>
-                                                </li>
-                                                <li class="event" data-date="2018 - 2020">
-                                                    <h4>MSc in Computer Science</h4>
-                                                    <p>Chennai Mathematical Institute</p>
-                                                </li>
-                                                <li class="event" data-date="2014 - 2018">
-                                                    <h4>B.E. in Information Science and Engineering </h4>
-                                                    <p>Visvesvaraya Technological University</p>
-                                                </li>
-                                                <li class="event" data-date="2007 - 2014">
-                                                    <h4>High School</h4>
-                                                    <p>Jawahar Navodaya Vidyalaya, Kodagu</p>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                      
-                </div>  
-            </div>
-        </div>
-    </section>
-    
-    
 
     <!-- Research Section -->
 
@@ -256,7 +189,7 @@
             <div class="modal-body row">
                 <div class="col-sm-12 col-md-12 col-lg-3 col-xl-3 col-xxl-3">
                     <div class="sticky-title">
-                        <h1>Preprints</h1>
+                        <h2>Preprints</h2>
                     </div>
                 </div>
 
@@ -270,8 +203,8 @@
                             <span>P1</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">An Improved EFX Guarantee for Complete Allocations with Additive Valuations<a href="#" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">An Improved EFX Guarantee for Complete Allocations with Additive Valuations<a href="#" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <!-- <p class="card-text-coauthors">with 
                                 <a href="https://rutamehta.cs.illinois.edu/" target="_blank" rel="noopener" class="link-secondary">Ruta Mehta</a> and 
                                 <a href="https://www.cmi.ac.in/~prajakta/" target="_blank" rel="noopener" class="link-secondary">Prajakta Nimbhorkar</a>
@@ -296,7 +229,7 @@
             <div class="modal-body row">
                 <div class="col-sm-12 col-md-12 col-lg-3 col-xl-3 col-xxl-3">
                     <div class="sticky-title">
-                        <h1>Publications</h1>
+                        <h2>Publications</h2>
                     </div>
                 </div>
 
@@ -308,8 +241,8 @@
                             <span>C10</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">Almost and Approximate EFX for Few Types of Agents <a href="https://www.arxiv.org/pdf/2508.15380" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">Almost and Approximate EFX for Few Types of Agents <a href="https://www.arxiv.org/pdf/2508.15380" class="link-primary" aria-label="Read Almost and Approximate EFX for Few Types of Agents (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://rutamehta.cs.illinois.edu/" target="_blank" rel="noopener" class="link-secondary">Ruta Mehta</a> and 
                                 <a href="https://www.cmi.ac.in/~prajakta/" target="_blank" rel="noopener" class="link-secondary">Prajakta Nimbhorkar</a>
@@ -324,9 +257,9 @@
                             <span>C9</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">The Landscape of Almost Equitable Allocations
-                                <a href="https://arxiv.org/pdf/2511.07395" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">The Landscape of Almost Equitable Allocations
+                                <a href="https://arxiv.org/pdf/2511.07395" class="link-primary" aria-label="Read The Landscape of Almost Equitable Allocations (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://faculty.ist.psu.edu/hadi/" target="_blank" rel="noopener" class="link-secondary">Hadi Hosseini</a>, 
                                 <a href="https://sites.google.com/iitgn.ac.in/aditi-sethia" target="_blank" rel="noopener" class="link-secondary">Aditi Sethia</a> and <a href="https://sites.google.com/view/jatinyadav/" target="_blank" rel="noopener" class="link-secondary">Jatin Yadav</a>
@@ -341,9 +274,9 @@
                             <span>C8</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">Best of Both Worlds Guarantees for Equitable Allocations 
-                                <a href="https://arxiv.org/pdf/2505.05809" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">Best of Both Worlds Guarantees for Equitable Allocations
+                                <a href="https://arxiv.org/pdf/2505.05809" class="link-primary" aria-label="Read Best of Both Worlds Guarantees for Equitable Allocations (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://www.tcs.tifr.res.in/~umang/" target="_blank" rel="noopener" class="link-secondary">Umang Bhaskar</a>,
                                 <a href="https://sites.google.com/iitgn.ac.in/aditi-sethia" target="_blank" rel="noopener" class="link-secondary">Aditi Sethia</a> and 
@@ -359,8 +292,8 @@
                             <span>C7</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">Fair and Efficient Allocation of Indivisible Mixed Manna <a href="https://arxiv.org/pdf/2507.03946" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">Fair and Efficient Allocation of Indivisible Mixed Manna <a href="https://arxiv.org/pdf/2507.03946" class="link-primary" aria-label="Read Fair and Efficient Allocation of Indivisible Mixed Manna (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://www.csa.iisc.ac.in/~barman/" target="_blank" rel="noopener" class="link-secondary">Siddharth Barman</a>,
                                 <a href="https://sites.google.com/iitgn.ac.in/aditi-sethia" target="_blank" rel="noopener" class="link-secondary">Aditi Sethia</a> and 
@@ -376,9 +309,9 @@
                             <span>C6</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">EFX Exists for Three Types of Agents 
-                                <a href="https://arxiv.org/pdf/2410.13580" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">EFX Exists for Three Types of Agents
+                                <a href="https://arxiv.org/pdf/2410.13580" class="link-primary" aria-label="Read EFX Exists for Three Types of Agents (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://iitpkd.ac.in/user/16558" target="_blank" rel="noopener" class="link-secondary">Pratik Ghosal</a>,
                                 <a href="https://www.cmi.ac.in/~prajakta/" target="_blank" rel="noopener" class="link-secondary">Prajakta Nimbhorkar</a> and 
@@ -393,9 +326,9 @@
                             <span>C5</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title"> Fair and Efficient Completion of Indivisible Goods. 
-                                <a href="https://arxiv.org/pdf/2406.09468" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title"> Fair and Efficient Completion of Indivisible Goods.
+                                <a href="https://arxiv.org/pdf/2406.09468" class="link-primary" aria-label="Read Fair and Efficient Completion of Indivisible Goods (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://sites.google.com/site/eigarashayumi/home" target="_blank" rel="noopener" class="link-secondary">Ayumi Igarashi</a> and 
                                 <a href="https://rohitvaish.in/" target="_blank" rel="noopener" class="link-secondary">Rohit Vaish</a>
@@ -411,9 +344,9 @@
                             <span>C4</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">(Almost Full) EFX for Three (and More) Types of Agents.
-                                <a href="https://arxiv.org/pdf/2301.10632" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">(Almost Full) EFX for Three (and More) Types of Agents.
+                                <a href="https://arxiv.org/pdf/2301.10632" class="link-primary" aria-label="Read (Almost Full) EFX for Three (and More) Types of Agents (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://iitpkd.ac.in/user/16558" target="_blank" rel="noopener" class="link-secondary">Pratik Ghosal</a>,
                                 <a href="https://www.cmi.ac.in/~prajakta/" target="_blank" rel="noopener" class="link-secondary">Prajakta Nimbhorkar</a> and 
@@ -430,9 +363,9 @@
                             <span>C3</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">Weighted Proportional Allocations of Indivisible Goods and Chores: Insights via Matchings. 
-                                <a href="https://arxiv.org/pdf/2312.15479.pdf" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">Weighted Proportional Allocations of Indivisible Goods and Chores: Insights via Matchings.
+                                <a href="https://arxiv.org/pdf/2312.15479.pdf" class="link-primary" aria-label="Read Weighted Proportional Allocations of Indivisible Goods and Chores: Insights via Matchings (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://www.cmi.ac.in/~prajakta/" target="_blank" rel="noopener" class="link-secondary">Prajakta Nimbhorkar</a>
                             </p>
@@ -447,9 +380,9 @@
                             <span>C2</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">Fair Healthcare Rationing to Maximize Dynamic Utilities. 
-                                <a href="https://arxiv.org/pdf/2303.11053.pdf" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">Fair Healthcare Rationing to Maximize Dynamic Utilities.
+                                <a href="https://arxiv.org/pdf/2303.11053.pdf" class="link-primary" aria-label="Read Fair Healthcare Rationing to Maximize Dynamic Utilities (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://www.cmi.ac.in/people/student-profile.php?id=aadityanganesh" target="_blank" rel="noopener" class="link-secondary">Aadityan Ganesh</a>,
                                 <a href="https://iitpkd.ac.in/user/16558" target="_blank" rel="noopener" class="link-secondary">Pratik Ghosal</a> and
@@ -465,9 +398,9 @@
                             <span>C1</span>
                         </div>
                         <div class="card-body">
-                            <h5 class="card-title">Disjoint Stable Matchings in Linear Time. 
-                                <a href="https://arxiv.org/pdf/2011.13248" class="link-primary"><i class="fa-solid fa-file-pdf"></i></a>
-                            </h5>
+                            <h3 class="card-title">Disjoint Stable Matchings in Linear Time.
+                                <a href="https://arxiv.org/pdf/2011.13248" class="link-primary" aria-label="Read Disjoint Stable Matchings in Linear Time (PDF)"><i class="fa-solid fa-file-pdf"></i></a>
+                            </h3>
                             <p class="card-text-coauthors">with 
                                 <a href="https://www.cmi.ac.in/people/student-profile.php?id=aadityanganesh" target="_blank" rel="noopener" class="link-secondary">Aadityan Ganesh</a>,
                                 <a href="https://www.cmi.ac.in/~prajakta/" target="_blank" rel="noopener" class="link-secondary">Prajakta Nimbhorkar</a> and 
@@ -509,6 +442,8 @@
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="border-top">
         <div class="container px-4 px-lg-5">
@@ -520,31 +455,6 @@
             </div>
         </div>
     </footer>
-    
-    
-
-    <!-- Include jQuery -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <!-- Include JavaScript file -->
-    <!-- <script src="assets/js/scroll.js"></script> -->
-    <!-- <script src="assets/js/readmore.js"></script> -->
-    <!-- Bootstrap 5 JS and Popper.js -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
-    <script>
-        $(".navbar-collapse a").click(function () {
-          $(".navbar-collapse").collapse("hide");
-        });
-    </script>
-    
-
-
     </div> 
-    <!-- div content -->
-     <script>
-        // Initialize Bootstrap tooltips
-        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
-        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
-    </script>
 </body>
 </html>
